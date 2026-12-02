@@ -2,7 +2,7 @@
 
 Dashboard web interativo desenvolvido para simular o monitoramento em tempo real de uma linha de produção industrial (extrusora). O sistema acompanha indicadores de desempenho (KPIs), variação térmica, controle operacional e registro de eventos.
 
-![Preview do Painel](./assets/preview.png)
+![Preview do Painel](./monitorador-industrial/preview.png)
 
 ## 🚀 Funcionalidades
 
