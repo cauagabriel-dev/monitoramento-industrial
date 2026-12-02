@@ -2,7 +2,7 @@
 
 Dashboard web interativo desenvolvido para simular o monitoramento em tempo real de uma linha de produção industrial (extrusora). O sistema acompanha indicadores de desempenho (KPIs), variação térmica, controle operacional e registro de eventos.
 
-![Preview do Painel](./preview.png)
+<img width="1356" height="684" alt="preview" src="https://github.com/user-attachments/assets/3cfed809-3da2-4c7d-abc3-41cd26847518" />
 
 ## 🚀 Funcionalidades
 
@@ -27,7 +27,7 @@ Dashboard web interativo desenvolvido para simular o monitoramento em tempo real
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/cauagabriel-dev/monitoramento-industrial.git
    ```
 2. Abra a pasta do projeto no **VS Code**.
 3. Utilize a extensão **Live Server** (clique com o botão direito em `index.html` > _Open with Live Server_) ou abra o arquivo `index.html` diretamente no navegador.
