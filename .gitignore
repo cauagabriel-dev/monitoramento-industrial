@@ -1,3 +1,5 @@
 .DS_Store
 Thumbs.db
 .vscode/
+chart.umd.min.js
+all.min.css
