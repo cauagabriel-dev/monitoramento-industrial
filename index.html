@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENAI | Painel de Controle de Produção</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1 class="logo">
+                <span class="senai">SENAI</span> <span class="divider">|</span> Painel de Controle de Produção
+            </h1>
+            <div class="header-actions">
+                <button id="btn-exportar" class="btn-secondary" onclick="exportarRelatorioCSV()">
+                    <i class="fa-solid fa-file-csv"></i> Exportar CSV
+                </button>
+                <div id="status-linha" class="status-badge ok">STATUS: OPERAÇÃO NORMAL</div>
+            </div>
+        </header>
+
+        <main class="grid-container">
+            <section class="kpi-row">
+                <div class="card">
+                    <h3>Peças Produzidas</h3>
+                    <p id="total-pecas">12,754</p>
+                </div>
+
+                <div class="card card-with-icon">
+                    <div>
+                        <h3>Temperatura Extrusora (°C)</h3>
+                        <p id="temp-maquina">65.0 °C</p>
+                    </div>
+                    <i class="fa-solid fa-temperature-half icon-temp"></i>
+                </div>
+
+                <div class="card card-with-progress">
+                    <div>
+                        <h3>Eficiência do Processo</h3>
+                        <p id="eficiencia">98%</p>
+                    </div>
+                    <div class="circle-progress">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" stroke-dasharray="98, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <text x="18" y="20.35" class="percentage">98%</text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-row">
+                <div class="card chart-card">
+                    <h2>Variação da Temperatura da Extrusora (Tempo Real)</h2>
+                    <div class="chart-wrapper">
+                        <canvas id="graficoProducao"></canvas>
+                    </div>
+                </div>
+
+                <div class="side-panel">
+                    <div class="card controls-card">
+                        <div class="controls-header">
+                            <h2>Controle Operacional</h2>
+                            <i class="fa-solid fa-desktop icon-control"></i>
+                        </div>
+                        <button id="btn-produzir" onclick="produzirLote()">
+                            Simular Produção de Lote <i class="fa-solid fa-hand-pointer btn-icon"></i>
+                        </button>
+                        <button id="btn-falha" class="btn-danger" onclick="simularFalha()">
+                            Simular Falha Crítica <i class="fa-solid fa-hand-pointer btn-icon"></i>
+                        </button>
+                        <button id="btn-reset" onclick="resetarSistema()">
+                            Resetar Sistema
+                        </button>
+                    </div>
+
+                    <div class="card log-card">
+                        <h3>Log de Eventos</h3>
+                        <ul id="lista-logs">
+                            <li><span class="time">[14:32:10]</span> Lote #452 concluído com sucesso.</li>
+                            <li><span class="time">[14:25:05]</span> Alerta: Temperatura Extrusora elevada (68.2 °C).</li>
+                            <li><span class="time">[14:15:55]</span> Sistema de resfriamento ativado.</li>
+                            <li><span class="time">[14:08:30]</span> Início da Produção de Lote #453.</li>
+                            <li><span class="time">[13:55:00]</span> Autodiagnóstico do sistema: <span class="highlight-ok">OK</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

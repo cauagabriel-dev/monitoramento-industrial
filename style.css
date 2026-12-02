@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #0b0e14;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.dashboard {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.logo .senai {
+  color: #ffffff;
+  font-weight: 800;
+  font-style: italic;
+  background: #007acc;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.logo .divider {
+  color: #007acc;
+  margin: 0 6px;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.ok {
+  background-color: #27ae60;
+  color: #ffffff;
+}
+
+.status-badge.erro {
+  background-color: #e74c3c;
+  color: #ffffff;
+  animation: piscar 0.8s infinite;
+}
+
+@keyframes piscar {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.btn-secondary {
+  background-color: #1a2332;
+  border: 1px solid #007acc;
+  color: #007acc;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #007acc;
+  color: #ffffff;
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background-color: #151a23;
+  border: 1px solid #1e2532;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.kpi-row .card h3 {
+  font-size: 0.9rem;
+  color: #8c9ba5;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.kpi-row .card p {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.card-with-icon,
+.card-with-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon-temp {
+  font-size: 2.2rem;
+  color: #007acc;
+}
+
+.circle-progress {
+  width: 50px;
+  height: 50px;
+}
+
+.circular-chart {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #222c3c;
+  stroke-width: 3.8;
+}
+
+.circle {
+  fill: none;
+  stroke: #007acc;
+  stroke-width: 3.8;
+  stroke-linecap: round;
+}
+
+.percentage {
+  fill: #ffffff;
+  font-size: 0.55rem;
+  text-anchor: middle;
+  font-weight: bold;
+}
+
+.content-row {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 20px;
+}
+
+.chart-card h2 {
+  font-size: 1.05rem;
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.chart-wrapper {
+  position: relative;
+  height: 380px;
+  width: 100%;
+}
+
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.controls-card .controls-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.controls-header h2 {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.icon-control {
+  font-size: 2.2rem;
+  color: #384556;
+}
+
+.controls-card button {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #263345;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.2s;
+}
+
+.controls-card button:hover {
+  background-color: #314259;
+}
+
+.controls-card button.btn-danger {
+  background-color: #8c2e2e;
+}
+
+.controls-card button.btn-danger:hover {
+  background-color: #a83838;
+}
+
+.btn-icon {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.log-card h3 {
+  font-size: 1rem;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+#lista-logs {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#lista-logs li {
+  font-size: 0.82rem;
+  color: #a0aec0;
+  line-height: 1.4;
+}
+
+#lista-logs .time {
+  color: #718096;
+}
+
+.highlight-ok {
+  color: #27ae60;
+  font-weight: bold;
+}
