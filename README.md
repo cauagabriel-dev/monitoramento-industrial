@@ -4,6 +4,7 @@ Dashboard web interativo desenvolvido para simular o monitoramento em tempo real
 
 <img width="1356" height="684" alt="preview" src="https://github.com/user-attachments/assets/3cfed809-3da2-4c7d-abc3-41cd26847518" />
 
+
 ## 🚀 Funcionalidades
 
 - **Monitoramento de KPIs:** Acompanhamento dinâmico de peças produzidas, temperatura atual da extrusora (°C) e eficiência do processo (%).
@@ -14,6 +15,8 @@ Dashboard web interativo desenvolvido para simular o monitoramento em tempo real
   - **Resetar Sistema:** Restaura os parâmetros normais de operação.
 - **Log de Eventos:** Histórico cronológico automático de todas as ações, alertas e falhas ocorridas.
 - **Exportação de Relatório:** Geração e download de arquivo `.csv` com o histórico de eventos registrados.
+- **Modo Automático:** Simula a operação contínua da linha de produção em tempo real.
+
 
 ## 🛠️ Tecnologias Utilizadas
 
